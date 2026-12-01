@@ -26,19 +26,28 @@
 <rect x="28" y="154" width="704" height="84" rx="14" fill="#091b2d"/><text x="52" y="186" font-family="Arial" font-size="14" fill="#7ee7ff">K-MTECH ENGINEERING WORKSPACE</text><text x="52" y="218" font-family="Arial" font-size="18" fill="#dcefff">Design • Develop • Deploy • Secure • Scale</text>
 </g>
 <g transform="translate(110 380)">
-<circle cx="115" cy="85" r="62" fill="#8a563b"/><path d="M53 89Q48 22 118 18q69 6 70 72-31-30-70-27-36-2-65 26Z" fill="#171827"/>
-<circle cx="89" cy="87" r="5" fill="#62dfff"/><circle cx="145" cy="87" r="5" fill="#62dfff"/><path d="M94 119q22 15 44 0" fill="none" stroke="#512c2a" stroke-width="5" stroke-linecap="round"/>
-<path d="M28 207q87-60 174 0l20 150H8Z" fill="#0c335d" stroke="#4ddcff" stroke-width="3"/><rect x="77" y="190" width="75" height="48" rx="8" fill="#071423" stroke="#55ddff"/><text x="114" y="220" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">CODE</text><path d="M74 346 34 405M157 346l42 59" stroke="#081528" stroke-width="25" stroke-linecap="round"/>
+<ellipse cx="115" cy="91" rx="58" ry="66" fill="#9b6448"/>
+<path d="M54 86Q42 31 88 10Q132-12 174 18Q196 35 177 88L158 62Q142 45 119 47Q84 43 58 72Z" fill="#151827"/>
+<path d="M59 68Q43 38 67 18M82 47Q71 20 94 8M118 45Q118 13 143 7M151 55Q171 28 177 23" fill="none" stroke="#24243a" stroke-width="12" stroke-linecap="round"/>
+<path d="M72 91Q91 73 108 91Q91 108 72 91ZM122 91Q140 73 158 91Q140 108 122 91Z" fill="#fff"/><ellipse cx="93" cy="91" rx="7" ry="10" fill="#45dfff"/><ellipse cx="140" cy="91" rx="7" ry="10" fill="#45dfff"/><circle cx="95" cy="88" r="2.5" fill="#101a2a"/><circle cx="142" cy="88" r="2.5" fill="#101a2a"/>
+<path d="M106 119Q116 125 126 119" fill="none" stroke="#5b302c" stroke-width="4" stroke-linecap="round"/>
+<path d="M28 207Q115 145 202 207L222 357H8Z" fill="#0b3158" stroke="#4ddcff" stroke-width="3"/><path d="M74 202Q115 226 156 202L150 241Q115 258 80 241Z" fill="#071423" stroke="#55ddff" stroke-width="2"/><text x="115" y="226" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#fff">CODE</text><path d="M75 347 38 405M155 347l39 58" stroke="#081528" stroke-width="25" stroke-linecap="round"/>
 </g>
 <g transform="translate(330 415)">
-<circle cx="95" cy="70" r="53" fill="#71442f"/><path d="M43 72Q42 20 98 16q57 3 58 58-30-25-58-20-29-4-55 18Z" fill="#241a27"/>
-<circle cx="76" cy="76" r="5" fill="#fff"/><circle cx="114" cy="76" r="5" fill="#fff"/><path d="M78 104q18 12 35 0" fill="none" stroke="#4c2827" stroke-width="4"/>
-<path d="M22 170q73-55 146 0l18 190H4Z" fill="#163f67" stroke="#4ddcff" stroke-width="3"/><rect x="54" y="190" width="82" height="52" rx="8" fill="#071423" stroke="#55ddff"/><path d="M65 208h58M65 223h40" stroke="#55ddff" stroke-width="4"/>
+<ellipse cx="95" cy="74" rx="51" ry="59" fill="#86543c"/>
+<path d="M43 70Q34 25 74 8Q112-8 143 18Q158 31 149 69L133 48Q114 31 92 38Q65 35 45 61Z" fill="#211927"/>
+<path d="M49 49Q36 28 59 11M77 36Q69 12 90 5M108 36Q110 8 129 10M130 49Q149 28 151 23" fill="none" stroke="#30233a" stroke-width="10" stroke-linecap="round"/>
+<path d="M57 77Q74 62 89 77Q74 93 57 77ZM101 77Q116 62 133 77Q117 93 101 77Z" fill="#fff"/><ellipse cx="75" cy="77" rx="6" ry="9" fill="#7d8cff"/><ellipse cx="117" cy="77" rx="6" ry="9" fill="#7d8cff"/><circle cx="76" cy="75" r="2" fill="#101a2a"/><circle cx="118" cy="75" r="2" fill="#101a2a"/>
+<path d="M84 103Q95 109 106 103" fill="none" stroke="#4c2928" stroke-width="4" stroke-linecap="round"/>
+<path d="M22 170Q95 118 168 170L186 360H4Z" fill="#143c66" stroke="#4ddcff" stroke-width="3"/><path d="M53 192L137 192L137 246L53 246Z" fill="#071423" stroke="#55ddff"/><path d="M66 210h58M66 226h40" stroke="#55ddff" stroke-width="4"/>
 </g>
 <g transform="translate(505 430)">
-<circle cx="80" cy="58" r="48" fill="#915c40"/><path d="M34 65Q33 14 82 10q49 5 52 53-22-25-52-18-25-4-48 20Z" fill="#121722"/>
-<circle cx="63" cy="64" r="4.5" fill="#fff"/><circle cx="98" cy="64" r="4.5" fill="#fff"/><path d="M64 91q16 10 30 0" fill="none" stroke="#512b27" stroke-width="4"/>
-<path d="M12 150q68-45 136 0l14 205H0Z" fill="#263b71" stroke="#4ddcff" stroke-width="3"/><circle cx="80" cy="205" r="28" fill="#071423" stroke="#55ddff"/><text x="80" y="212" text-anchor="middle" font-family="Arial" font-size="14" fill="#fff">AI</text>
+<ellipse cx="80" cy="62" rx="46" ry="52" fill="#a66a4c"/>
+<path d="M37 62Q28 22 62 6Q95-10 122 13Q139 28 127 66L113 44Q96 29 78 35Q57 32 40 53Z" fill="#111722"/>
+<path d="M43 39Q31 21 51 7M67 32Q61 8 78 2M91 34Q96 8 112 11M109 44Q127 27 128 21" fill="none" stroke="#1e2740" stroke-width="9" stroke-linecap="round"/>
+<path d="M47 65Q61 53 75 65Q61 78 47 65ZM86 65Q100 53 114 65Q100 78 86 65Z" fill="#fff"/><ellipse cx="61" cy="65" rx="5.5" ry="8" fill="#ff79d6"/><ellipse cx="100" cy="65" rx="5.5" ry="8" fill="#ff79d6"/><circle cx="62" cy="63" r="2" fill="#101a2a"/><circle cx="101" cy="63" r="2" fill="#101a2a"/>
+<path d="M70 88Q80 94 90 88" fill="none" stroke="#512b27" stroke-width="4" stroke-linecap="round"/>
+<path d="M12 150Q80 105 148 150L162 355H-2Z" fill="#26396e" stroke="#4ddcff" stroke-width="3"/><circle cx="80" cy="205" r="30" fill="#071423" stroke="#55ddff" stroke-width="3"><animate attributeName="r" values="28;32;28" dur="2s" repeatCount="indefinite"/></circle><text x="80" y="212" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#fff">AI</text>
 </g>
 <text x="800" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#8fdff4">INNOVATE • AUTOMATE • PROTECT • TRANSFORM</text>
 </svg>
