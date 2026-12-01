@@ -1,6 +1,10 @@
 # K-mTech
 
 <p align="center">
+  <img src="https://avatars.githubusercontent.com/u/363421984?v=4" alt="K-mTech organization logo" width="120">
+</p>
+
+<p align="center">
   <img src="./assets/kamtech-tech-banner.svg" alt="K-mTech — Technology, Software and Innovation" width="100%">
 </p>
 
