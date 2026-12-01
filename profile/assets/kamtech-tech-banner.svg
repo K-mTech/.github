@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".52" stop-color="#0b3156"/><stop offset="1" stop-color="#04101d"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#35d8ff"/><stop offset="1" stop-color="#6575ff"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8bdfff" stroke-opacity=".07"/></pattern>
+<filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-opacity=".45"/></filter>
+</defs>
+<rect width="1600" height="720" rx="28" fill="url(#bg)"/><rect width="1600" height="720" rx="28" fill="url(#grid)"/>
+<circle cx="1270" cy="170" r="360" fill="#35d8ff" opacity=".08"/>
+<circle cx="300" cy="620" r="300" fill="#6575ff" opacity=".07"/>
+<g transform="translate(92 68)">
+<circle cx="52" cy="52" r="48" fill="#081a31" stroke="url(#a)" stroke-width="4"/>
+<path d="M25 78 51 25l28 53H61L51 57 41 78Z" fill="#fff"/><path d="m57 28 32 50H72L52 45Z" fill="#37d8ff"/>
+<text x="118" y="50" font-family="Arial,sans-serif" font-size="44" font-weight="800" fill="#fff">K-mTech</text>
+<text x="120" y="82" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" fill="#8feaff">TECHNOLOGY • SOFTWARE • INNOVATION</text>
+</g>
+<text x="92" y="215" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#fff">Building Digital Solutions</text>
+<text x="92" y="273" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="url(#a)">for a Smarter Future.</text>
+<text x="96" y="318" font-family="Arial,sans-serif" font-size="22" fill="#b8d9eb">Software engineering • AI/ML • Web &amp; mobile • Cloud • Cybersecurity • Data</text>
+<g transform="translate(720 360)" filter="url(#shadow)">
+<rect width="760" height="270" rx="24" fill="#071322" stroke="#2d83ad" stroke-opacity=".75"/>
+<rect x="28" y="28" width="210" height="105" rx="14" fill="#0b2239"/><rect x="255" y="28" width="225" height="105" rx="14" fill="#0b2239"/><rect x="497" y="28" width="235" height="105" rx="14" fill="#0b2239"/>
+<text x="48" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SYSTEM STATUS</text><circle cx="52" cy="91" r="8" fill="#4be7a2"/><text x="70" y="97" font-family="Arial" font-size="22" fill="#fff">Operational</text>
+<text x="275" y="58" font-family="Arial" font-size="14" fill="#71e4ff">PRODUCTIVITY</text><path d="M275 105h30V82h30v16h30V65h30v20h30v-48h30v68" fill="none" stroke="#55dcff" stroke-width="4"/>
+<text x="517" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SECURITY</text><path d="M520 96q48-70 96 0q48-70 96 0" fill="none" stroke="#7385ff" stroke-width="4"/>
+<rect x="28" y="154" width="704" height="84" rx="14" fill="#091b2d"/><text x="52" y="186" font-family="Arial" font-size="14" fill="#7ee7ff">K-MTECH ENGINEERING WORKSPACE</text><text x="52" y="218" font-family="Arial" font-size="18" fill="#dcefff">Design • Develop • Deploy • Secure • Scale</text>
+</g>
+<g transform="translate(110 380)">
+<circle cx="115" cy="85" r="62" fill="#8a563b"/><path d="M53 89Q48 22 118 18q69 6 70 72-31-30-70-27-36-2-65 26Z" fill="#171827"/>
+<circle cx="89" cy="87" r="5" fill="#62dfff"/><circle cx="145" cy="87" r="5" fill="#62dfff"/><path d="M94 119q22 15 44 0" fill="none" stroke="#512c2a" stroke-width="5" stroke-linecap="round"/>
+<path d="M28 207q87-60 174 0l20 150H8Z" fill="#0c335d" stroke="#4ddcff" stroke-width="3"/><rect x="77" y="190" width="75" height="48" rx="8" fill="#071423" stroke="#55ddff"/><text x="114" y="220" text-anchor="middle" font-family="Arial" font-size="15" fill="#fff">CODE</text><path d="M74 346 34 405M157 346l42 59" stroke="#081528" stroke-width="25" stroke-linecap="round"/>
+</g>
+<g transform="translate(330 415)">
+<circle cx="95" cy="70" r="53" fill="#71442f"/><path d="M43 72Q42 20 98 16q57 3 58 58-30-25-58-20-29-4-55 18Z" fill="#241a27"/>
+<circle cx="76" cy="76" r="5" fill="#fff"/><circle cx="114" cy="76" r="5" fill="#fff"/><path d="M78 104q18 12 35 0" fill="none" stroke="#4c2827" stroke-width="4"/>
+<path d="M22 170q73-55 146 0l18 190H4Z" fill="#163f67" stroke="#4ddcff" stroke-width="3"/><rect x="54" y="190" width="82" height="52" rx="8" fill="#071423" stroke="#55ddff"/><path d="M65 208h58M65 223h40" stroke="#55ddff" stroke-width="4"/>
+</g>
+<g transform="translate(505 430)">
+<circle cx="80" cy="58" r="48" fill="#915c40"/><path d="M34 65Q33 14 82 10q49 5 52 53-22-25-52-18-25-4-48 20Z" fill="#121722"/>
+<circle cx="63" cy="64" r="4.5" fill="#fff"/><circle cx="98" cy="64" r="4.5" fill="#fff"/><path d="M64 91q16 10 30 0" fill="none" stroke="#512b27" stroke-width="4"/>
+<path d="M12 150q68-45 136 0l14 205H0Z" fill="#263b71" stroke="#4ddcff" stroke-width="3"/><circle cx="80" cy="205" r="28" fill="#071423" stroke="#55ddff"/><text x="80" y="212" text-anchor="middle" font-family="Arial" font-size="14" fill="#fff">AI</text>
+</g>
+<text x="800" y="688" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#8fdff4">INNOVATE • AUTOMATE • PROTECT • TRANSFORM</text>
+</svg>
