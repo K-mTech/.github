@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/kamtech-tech-banner.svg" alt="K-mTech — Technology, Software and Innovation" width="100%">
+  <img src="./assets/k-mtech-profile-banner.jpg" alt="K-mTech — Technology, Software and Innovation" width="100%">
 </p>
 
 <h1 align="center">K-mTech</h1>
