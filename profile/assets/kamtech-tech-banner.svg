@@ -6,10 +6,10 @@
 <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-opacity=".45"/></filter>
 </defs>
 <rect width="1600" height="720" rx="28" fill="url(#bg)"/><rect width="1600" height="720" rx="28" fill="url(#grid)"/>
-<circle cx="1270" cy="170" r="360" fill="#35d8ff" opacity=".08"/>
-<circle cx="300" cy="620" r="300" fill="#6575ff" opacity=".07"/>
+<circle cx="1270" cy="170" r="360" fill="#35d8ff" opacity=".08"><animate attributeName="opacity" values=".04;.12;.04" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="300" cy="620" r="300" fill="#6575ff" opacity=".07"><animate attributeName="opacity" values=".03;.10;.03" dur="5s" repeatCount="indefinite"/></circle>
 <g transform="translate(92 68)">
-<circle cx="52" cy="52" r="48" fill="#081a31" stroke="url(#a)" stroke-width="4"/>
+<circle cx="52" cy="52" r="48" fill="#081a31" stroke="url(#a)" stroke-width="4"><animate attributeName="r" values="48;51;48" dur="3s" repeatCount="indefinite"/></circle>
 <path d="M25 78 51 25l28 53H61L51 57 41 78Z" fill="#fff"/><path d="m57 28 32 50H72L52 45Z" fill="#37d8ff"/>
 <text x="118" y="50" font-family="Arial,sans-serif" font-size="44" font-weight="800" fill="#fff">K-mTech</text>
 <text x="120" y="82" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" fill="#8feaff">TECHNOLOGY • SOFTWARE • INNOVATION</text>
@@ -20,9 +20,9 @@
 <g transform="translate(720 360)" filter="url(#shadow)">
 <rect width="760" height="270" rx="24" fill="#071322" stroke="#2d83ad" stroke-opacity=".75"/>
 <rect x="28" y="28" width="210" height="105" rx="14" fill="#0b2239"/><rect x="255" y="28" width="225" height="105" rx="14" fill="#0b2239"/><rect x="497" y="28" width="235" height="105" rx="14" fill="#0b2239"/>
-<text x="48" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SYSTEM STATUS</text><circle cx="52" cy="91" r="8" fill="#4be7a2"/><text x="70" y="97" font-family="Arial" font-size="22" fill="#fff">Operational</text>
-<text x="275" y="58" font-family="Arial" font-size="14" fill="#71e4ff">PRODUCTIVITY</text><path d="M275 105h30V82h30v16h30V65h30v20h30v-48h30v68" fill="none" stroke="#55dcff" stroke-width="4"/>
-<text x="517" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SECURITY</text><path d="M520 96q48-70 96 0q48-70 96 0" fill="none" stroke="#7385ff" stroke-width="4"/>
+<text x="48" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SYSTEM STATUS</text><circle cx="52" cy="91" r="8" fill="#4be7a2"><animate attributeName="r" values="7;11;7" dur="1.5s" repeatCount="indefinite"/></circle><text x="70" y="97" font-family="Arial" font-size="22" fill="#fff">Operational</text>
+<text x="275" y="58" font-family="Arial" font-size="14" fill="#71e4ff">PRODUCTIVITY</text><path d="M275 105h30V82h30v16h30V65h30v20h30v-48h30v68" fill="none" stroke="#55dcff" stroke-width="4" stroke-dasharray="12 7"><animate attributeName="stroke-dashoffset" from="0" to="-76" dur="2s" repeatCount="indefinite"/></path>
+<text x="517" y="58" font-family="Arial" font-size="14" fill="#71e4ff">SECURITY</text><path d="M520 96q48-70 96 0q48-70 96 0" fill="none" stroke="#7385ff" stroke-width="4" stroke-dasharray="18 8"><animate attributeName="stroke-dashoffset" from="0" to="-52" dur="2.5s" repeatCount="indefinite"/></path>
 <rect x="28" y="154" width="704" height="84" rx="14" fill="#091b2d"/><text x="52" y="186" font-family="Arial" font-size="14" fill="#7ee7ff">K-MTECH ENGINEERING WORKSPACE</text><text x="52" y="218" font-family="Arial" font-size="18" fill="#dcefff">Design • Develop • Deploy • Secure • Scale</text>
 </g>
 <g transform="translate(110 380)">
