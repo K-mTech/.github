@@ -5,7 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-mTech/.github/main/profile/assets/k-mtech-profile-banner.jpg" alt="K-mTech — Technology, Software and Innovation" width="100%">
+  <a href="https://github.com/K-mTech">
+    <img src="https://raw.githubusercontent.com/K-mTech/.github/main/profile/assets/k-mtech-profile-banner.jpg" alt="K-mTech — Innovative Technology Solutions" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <strong>BUILD • SECURE • INNOVATE</strong><br>
+  <sub>Software Engineering • AI/ML • Web & Mobile • Cloud • Cybersecurity • Data • Automation</sub>
 </p>
 
 <h1 align="center">K-mTech</h1>
